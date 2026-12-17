@@ -1,0 +1,17 @@
+# Wind Snooper wind profile from LOG00001.TXT
+# Altitude reference: AGL (Above Ground Level) - set this in OpenRocket; pad 300 m MSL (GPS)
+# Units: altitude m, speed m/s, direction deg the wind comes FROM (0 = N), stddev m/s
+altitude,speed,direction,stddev
+24.0,2.86,209,0.21
+72.6,3.83,221,0.34
+128.4,4.82,234,0.32
+176.0,5.61,244,0.38
+229.5,6.40,252,0.38
+277.0,7.36,258,0.21
+326.2,7.61,261,0.34
+376.9,8.27,266,0.15
+426.4,8.76,268,0.23
+470.2,9.02,271,0.34
+523.7,9.27,273,0.24
+576.1,9.41,275,0.20
+621.5,9.65,277,0.25

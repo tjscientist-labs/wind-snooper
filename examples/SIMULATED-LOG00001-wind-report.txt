@@ -1,0 +1,26 @@
+Wind Snooper wind profile - LOG00001.TXT - 2026-12-17 - SIMULATED test flight (OpenRocket G64-7W through a known wind), not a real log
+
+Launch 14:00:00 UTC   apogee 2,148 ft AGL at 14:00:10 UTC   landed 14:02:27 UTC
+Descent rate 15.8 ft/s (4.8 m/s)   drift 3,035 ft toward 84 deg (E)
+Mean wind over the descent: 15.2 mph from 261 deg (W)
+
+   Height ft          band  wind mph       from  gust sd fall ft/s   n
+       2,039     1969-2133      21.6      277 W      0.6        15   9
+       1,890     1804-1969      21.0      275 W      0.5        16  10
+       1,718     1640-1804      20.7      273 W      0.5        16  11
+       1,543     1476-1640      20.2      271 W      0.8        15  10
+       1,399     1312-1476      19.6      268 W      0.5        17   9
+       1,237     1148-1312      18.5      266 W      0.3        16  11
+       1,070      984-1148      17.0      261 W      0.8        16  10
+         909       820-984      16.5    258 WSW      0.5        17   9
+         753       656-820      14.3    252 WSW      0.9        15  12
+         578       492-656      12.6    244 WSW      0.9        18   9
+         421       328-492      10.8     234 SW      0.7        15  11
+         238       164-328       8.6     221 SW      0.8        15  12
+          79         0-164       6.4    209 SSW      0.5        15   9
+
+Checks
+- 317 fixes, 317 RMC, 6 bad lines, 5 no-fix lines; 132 descent samples
+- velocity from doppler; Doppler vs position differences: 0.49 m/s rms
+- above 2,039 ft OpenRocket uses the top level's wind: flights higher than this one are extrapolated
+- OpenRocket: Import levels, then set Altitude reference to AGL (Above Ground Level)
